@@ -1,0 +1,13 @@
+# MPLAB X 編譯產物
+build/
+dist/
+debug/
+
+# MPLAB X 個人設定（每台電腦不同）
+nbproject/private/
+nbproject/Makefile-*
+nbproject/Package-*
+
+# 其他
+*.bak
+.vscode/
